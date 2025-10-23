@@ -86,26 +86,3 @@ print(prediction)
 ```
 
 
-## 🔥 Web Interface & API Documentation
-
-In order to make it easy for anyone to interact with the model,we created a clean web interface using ReactJS and deployed it on Heroku cloud space. We also created a microservice Rest API, so that developers can use this model in their applications.
-
-- Checkout Official Website : [phishr.vercel.com](https://phishr.vercel.app/)
-- Frontend Repository : [here](https://github.com/deepeshdm/phishr) (Newly Updated 2023)
-- Backend API repository : [here](https://github.com/deepeshdm/Phishr-API) (Newly Updated 2023)
-
-<div align="center">
-<img src="/Imgs/phishr-demo3.gif" width="90%"/>
-</div>
-
-## Improvements to make
-This project was done just for the sake of learning end-to-end ML deployment,so far less focus was given on optimizing model performances.Further things which can be done for Improving this model :
-- Collecting more data which has less "sparse" features.
-- Reducing the number of features through feature-selection
-- Optimising the model for precion rather than recall.
-
-### Related
-- https://github.com/ANG13T/url_genie
-
-
-
